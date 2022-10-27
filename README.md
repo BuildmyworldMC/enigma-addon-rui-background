@@ -1,29 +1,13 @@
-# README #
+# Addon Rui Arrière-plan personnalisé - Resources pack Enigma - Edition Buildmyworld
 
-This README would normally document whatever steps are necessary to get your application up and running.
+![Apercu de l'addon](./preview.jpg)
 
-### What is this repository for? ###
+Version supportée :
 
-* Quick summary
-* Version
-* [Learn Markdown](https://bitbucket.org/tutorials/markdowndemo)
+- 1.19
 
-### How do I get set up? ###
+D'autres versions sont supportées disponible sur : https://buildmyworld.fr/resources
 
-* Summary of set up
-* Configuration
-* Dependencies
-* Database configuration
-* How to run tests
-* Deployment instructions
+## Remerciement
 
-### Contribution guidelines ###
-
-* Writing tests
-* Code review
-* Other guidelines
-
-### Who do I talk to? ###
-
-* Repo owner or admin
-* Other community or team contact
+Contribution d'Infernaton pour cet addon
